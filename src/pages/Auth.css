@@ -1,0 +1,73 @@
+/* src/pages/Auth.css - F1-style login/register card */
+
+.auth-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* aligns near top like F1 pages */
+  min-height: calc(100vh - var(--header-height, 82px));
+  background-color: var(--rn365-grey-bg, #f6f5f4);
+  color: var(--rn365-dark-text, #222);
+  padding: 2.2rem 1rem 4rem 1rem;
+  box-sizing: border-box;
+}
+
+/* Ensure the auth card sits below the sticky header (prevents header overlap)
+  Using main's padding and layout instead of forcing top margin here. */
+
+.auth-form-card {
+  background-color: #fbf8f6; /* soft off-white */
+  padding: 1.1rem 1.6rem 1.6rem 1.6rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  text-align: left;
+  width: 100%;
+  max-width: 760px; /* wide card to match register layout */
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+/* Make sure the form card appears above header overlays */
+.auth-form-card { position: relative; z-index: 3; }
+
+.auth-card-large { max-width: 760px; padding: 1.6rem; }
+
+.auth-tabs { display:flex; gap:18px; justify-content:flex-start; margin-bottom:0.6rem; }
+.auth-tabs .tab { padding:10px 16px; color:#fff; background:#333; border-radius:0 0 6px 6px; text-decoration:none; font-weight:700; }
+.auth-tabs .tab.active { background:#2f2f34; border-bottom:4px solid var(--rn365-red); }
+
+.auth-title { font-size: 2.2rem; margin: 8px 0 8px 0; color:var(--rn365-dark-text); text-transform:uppercase; font-weight:800; }
+.auth-sub { margin-bottom: 1rem; color: var(--rn365-mid-grey); font-size: 1rem; }
+
+.auth-form { margin-top: 0.4rem; }
+.form-group { margin-bottom: 1rem; }
+.form-group label { display:block; margin-bottom:0.5rem; color:var(--rn365-dark-text); font-weight:600; }
+
+.auth-input { width: 100%; padding: 1rem 1.25rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: #fff; color: var(--rn365-dark-text); font-size:1rem; }
+.auth-input:focus { border-color: var(--rn365-red); box-shadow: 0 0 0 4px rgba(225,16,0,0.06); outline: none; }
+
+.form-row.two-col { display:flex; gap:18px; }
+.form-row.two-col .form-group { flex:1; }
+
+.password-wrapper { position: relative; }
+.password-toggle { position:absolute; right:12px; top:50%; transform:translateY(-50%); background:transparent; border:none; color:var(--rn365-mid-grey); cursor:pointer; font-size:1.05rem; }
+
+.password-rules { font-size:0.9rem; color:var(--rn365-mid-grey); margin-top:8px; }
+
+.checkbox-group .checkbox { font-size:0.95rem; color:var(--rn365-dark-text); }
+
+.auth-form-card .auth-form-row { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-top:14px; }
+.auth-cta { width:auto; padding: 0.9rem 1.4rem; background: var(--rn365-red); color:#fff; border-radius:8px; border:none; font-weight:700; cursor:pointer; text-transform:uppercase; }
+.auth-cta:hover { background: #c70400; }
+
+.forgot-link { color:#b82a2a; text-decoration:underline; margin-left:auto; font-weight:700; }
+
+.auth-switch-link { margin-top: 1.2rem; font-size: 1rem; }
+.auth-switch-link .register-link { font-weight:700; color:var(--rn365-red); text-decoration:underline; }
+
+.error-message { color: #9b1f1f; background: rgba(155,31,31,0.06); padding: 0.8rem; border-radius:6px; border:1px solid rgba(155,31,31,0.12); margin-bottom:1rem; }
+
+@media (max-width: 800px) {
+  .form-row.two-col { flex-direction:column; }
+  .auth-form-card { max-width: 520px; }
+  .auth-tabs { justify-content:center; }
+}

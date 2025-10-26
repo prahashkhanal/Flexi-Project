@@ -1,0 +1,1 @@
+node_modules/echo dist/echo .envecho .DS_Storeecho .vscode/echo npm-debug.log*echo yarn-error.log*

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#000000"/>
+  <g transform="translate(8,8) scale(0.75)">
+    <!-- stylized 'F' in red -->
+    <path d="M6 2 H34 V8 H14 V18 H32 V24 H14 V38 H6 Z" fill="#E10600"/>
+  </g>
+</svg>
